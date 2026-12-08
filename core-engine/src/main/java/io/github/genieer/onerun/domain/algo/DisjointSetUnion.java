@@ -1,6 +1,6 @@
 package io.github.genieer.onerun.domain.algo;
 
-public class DisjointSetUnion {
+public final class DisjointSetUnion {
   private final int[] parent;
   private final int[] rank;
   private int componentsCount;
