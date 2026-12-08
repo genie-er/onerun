@@ -7,7 +7,7 @@
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Gradle](https://img.shields.io/badge/Gradle-Kotlin%20DSL-blue)
 ![LibGDX](https://img.shields.io/badge/Renderer-LibGDX-red)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 ## Overview
 
