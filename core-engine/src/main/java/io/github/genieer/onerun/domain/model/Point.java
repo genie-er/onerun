@@ -19,4 +19,8 @@ public record Point(int x, int y) {
     int dy = this.y - other.y;
     return Math.hypot(dx, dy);
   }
+
+  public boolean isOrthogonallyAdjacentTo(Point other) {
+    return manhattanDistanceTo(other) == 1;
+  }
 }
