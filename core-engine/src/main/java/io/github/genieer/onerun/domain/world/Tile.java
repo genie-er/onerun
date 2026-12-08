@@ -1,6 +1,6 @@
 package io.github.genieer.onerun.domain.world;
 
-public sealed interface Tile permits Tile.Empty, Tile.Floor, Tile.Wall, Tile.Door {
+public sealed interface Tile permits Tile.Empty, Tile.Floor, Tile.Wall, Tile.Door, Tile.LevelExit {
 
   boolean isWalkable();
 
@@ -14,7 +14,7 @@ public sealed interface Tile permits Tile.Empty, Tile.Floor, Tile.Wall, Tile.Doo
 
     @Override
     public boolean isTransparent() {
-      return true;
+      return false;
     }
   }
 
@@ -55,6 +55,18 @@ public sealed interface Tile permits Tile.Empty, Tile.Floor, Tile.Wall, Tile.Doo
 
     public Door open() {
       return new Door(true);
+    }
+  }
+
+  record LevelExit() implements Tile {
+    @Override
+    public boolean isWalkable() {
+      return true;
+    }
+
+    @Override
+    public boolean isTransparent() {
+      return true;
     }
   }
 }

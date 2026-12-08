@@ -17,7 +17,7 @@ class DomainModelTest {
     Stats stats = Stats.of(20, 5, 2, 100);
     Player player = new Player("Hero", new Point(2, 2), stats);
 
-    player.moveTo(player.position().move(Direction.DOWN_RIGHT));
+    player.moveTo(player.position().move(Direction.SOUTH_WEST));
     assertThat(player.position()).isEqualTo(new Point(3, 3));
 
     // 6 входящего урона - 2 защиты = 4 фактического урона
