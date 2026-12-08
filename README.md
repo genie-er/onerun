@@ -4,10 +4,10 @@
 > pure business logic (`core-engine`) and graphical presentation (`desktop-client`).
 
 [![Java CI with Gradle](https://github.com/genie-er/onerun/actions/workflows/ci.yml/badge.svg)](https://github.com/genie-er/onerun/actions/workflows/ci.yml)
-![Java](https://img.shields.io/badge/Java)
-![Gradle](https://shields.io)
-![LibGDX](https://shields.io)
-![License](https://shields.io)
+![Java](https://img.shields.io/badge/Java-21-orange)
+![Gradle](https://img.shields.io/badge/Gradle-Kotlin%20DSL-blue)
+![LibGDX](https://img.shields.io/badge/Renderer-LibGDX-red)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 ## Overview
 
