@@ -3,7 +3,8 @@
 > A modular, turn-based 2D roguelike built with **Java 21** and **LibGDX**, designed with a strict separation between
 > pure business logic (`core-engine`) and graphical presentation (`desktop-client`).
 
-![Java](https://shields.io)
+[![Java CI with Gradle](https://github.com/genie-er/onerun/actions/workflows/ci.yml/badge.svg)](https://github.com/genie-er/onerun/actions/workflows/ci.yml)
+![Java](https://img.shields.io/badge/Java)
 ![Gradle](https://shields.io)
 ![LibGDX](https://shields.io)
 ![License](https://shields.io)
